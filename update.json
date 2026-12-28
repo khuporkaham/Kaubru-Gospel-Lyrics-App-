@@ -1,7 +1,7 @@
 {
-  "versionCode": "3.2.3",
-  "version": "3.2.3",
-  "forceUpdate": true,
-  "message": "New Update Available! Please Update Now.",
-  "apkUrl": "https://www.mediafire.com/file/s4giyws76nxe2/Kaubru+Gospel+Rchahmung.apk/file"
+  "versionCode": "4.0",
+  "version": "4.0",
+  "status": "Update Available!",
+  "message": "New Update Available! Please Update To Continue.",
+  "link": "https://kaubrugospel.online"
 }
